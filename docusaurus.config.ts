@@ -5,7 +5,7 @@ import type * as Preset from "@docusaurus/preset-classic";
 const config: Config = {
   title: "Monokera Partner Portal",
   tagline: "Portal de integración para canales de venta y aseguradoras",
-  favicon: "img/favicon.ico",
+  favicon: "img/logo.svg",
   future: { v4: true },
   url: "https://portal.monokera.example",
   baseUrl: "/",
@@ -36,7 +36,7 @@ const config: Config = {
       respectPrefersColorScheme: true,
     },
     navbar: {
-      title: "Monokera",
+      title: "",
       logo: {
         alt: "Monokera Logo",
         src: "img/logo.svg",
