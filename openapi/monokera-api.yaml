@@ -1,0 +1,26 @@
+openapi: 3.0.3
+info:
+  title: Monokera Payments API
+  version: 1.0.0
+  description: API de ejemplo
+servers:
+  - url: https://api.monokera.com
+paths:
+  /payments:
+    get:
+      summary: Listar pagos
+      responses:
+        "200":
+          description: OK
+  /payments/{id}:
+    get:
+      summary: Consultar un pago por ID
+      parameters:
+        - in: path
+          name: id
+          required: true
+          schema:
+            type: string
+      responses:
+        "200":
+          description: OK
